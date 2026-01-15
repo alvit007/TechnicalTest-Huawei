@@ -1,0 +1,13 @@
+{
+  "name": "task2-automationcronjob",
+  "version": "1.0.0",
+  "description": "Cron job scripts untuk collect auto save dan cleansing hapus data lebih dari sebulan",
+  "main": "cron-collector.js",
+  "scripts": {
+    "collector": "node cron-collector.js",
+    "cleaner": "node cron-cleaner.js"
+  },
+  "dependencies": {
+    "node-cron": "^3.0.3"
+  }
+}
